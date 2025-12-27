@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LinguaRise — Learn languages the way you live them</title>
+  <meta name="description" content="Personalized language learning with bilingual support, live tutors, and cultural immersion labs." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">LR</span>
+        <span class="brand-name">LinguaRise</span>
+      </a>
+
+      <div class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#testimonials">Stories</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="#pricing">View plans</a>
+        <a class="btn btn-primary" href="#pricing">Start free trial</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-label="LinguaRise hero">
+      <!-- base gradients/noise -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-noise" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <div class="hero-gradient" aria-hidden="true"></div>
+      </div>
+
+      <!-- NEW: full-hero floating words layer (behind content) -->
+      <div class="hero-words" aria-hidden="true">
+        <div class="words-stage" id="wordsStage">
+          <span class="float-word" data-depth="70">Hi</span>
+          <span class="float-word" data-depth="120">Hola</span>
+          <span class="float-word" data-depth="90">Bonjour</span>
+          <span class="float-word" data-depth="140">Ciao</span>
+          <span class="float-word" data-depth="110">Olá</span>
+          <span class="float-word" data-depth="160">你好</span>
+          <span class="float-word" data-depth="130">こんにちは</span>
+          <span class="float-word" data-depth="150">안녕하세요</span>
+          <span class="float-word" data-depth="100">مرحبا</span>
+          <span class="float-word" data-depth="125">Hej</span>
+          <span class="float-word" data-depth="155">नमस्ते</span>
+          <span class="float-word" data-depth="95">Salut</span>
+
+          <!-- add more for richer background -->
+          <span class="float-word" data-depth="135">Hallo</span>
+          <span class="float-word" data-depth="115">Привет</span>
+          <span class="float-word" data-depth="145">Cześć</span>
+          <span class="float-word" data-depth="105">Szia</span>
+          <span class="float-word" data-depth="165">Xin chào</span>
+          <span class="float-word" data-depth="85">Merhaba</span>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Personalized paths • Live tutors • Cultural labs
+          </p>
+
+          <h1 class="hero-title">
+            Learn languages the way you <span class="script">live</span> them.
+          </h1>
+
+          <p class="hero-sub">
+            Goal-based learning built for real conversations—career, travel, or study—with bilingual support from day one.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#pricing">Start your free trial</a>
+            <a class="btn btn-ghost" href="#how">Take the 60‑second placement quiz</a>
+          </div>
+
+          <p class="microcopy">
+            No credit card required • Cancel anytime • Secure payments
+          </p>
+
+          <div class="trust-row" aria-label="Trust indicators">
+            <span class="trust-pill">Certified tutors</span>
+            <span class="trust-pill">4.8★ learner rating</span>
+            <span class="trust-pill">Privacy-first</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <aside class="preview" aria-label="Product preview">
+            <div class="preview-top">
+              <div class="preview-title">
+                <strong>Your Path</strong>
+                <span class="badge badge-soft">Career track</span>
+              </div>
+              <div class="preview-sub">Spanish • Week 2</div>
+            </div>
+
+            <div class="preview-card">
+              <div class="row">
+                <div class="dot"></div>
+                <div class="row-main">
+                  <div class="row-title">Next lesson</div>
+                  <div class="row-sub">Meetings & small talk • 12 min</div>
+                </div>
+                <span class="pill pill-emerald">Start</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" style="width: 62%"></div>
+              </div>
+              <div class="preview-meta">
+                <span>Milestone 2</span>
+                <span>62%</span>
+              </div>
+            </div>
+
+            <div class="preview-card">
+              <div class="row">
+                <div class="avatar-mini">A</div>
+                <div class="row-main">
+                  <div class="row-title">Tutor session</div>
+                  <div class="row-sub">Ana • Thu 7:30 PM</div>
+                </div>
+                <span class="pill">Reschedule</span>
+              </div>
+              <div class="chips-mini">
+                <span class="chip-mini">Accent tuning</span>
+                <span class="chip-mini">Interview phrases</span>
+              </div>
+            </div>
+
+            <div class="preview-foot">
+              <span class="fine-on-dark">Bilingual support available 24/7</span>
+              <span class="fine-on-dark">Weekly progress notes</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="hero-bottom container">
+        <div class="hero-metrics">
+          <div class="metric">
+            <div class="metric-number counter" data-target="40">0</div>
+            <div class="metric-label">Countries represented</div>
+          </div>
+          <div class="metric">
+            <div class="metric-number counter" data-target="120000">0</div>
+            <div class="metric-label">Lessons delivered</div>
+          </div>
+          <div class="metric">
+            <div class="metric-number">24/7</div>
+            <div class="metric-label">Bilingual support</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>Start in minutes. Build consistency with a path that adapts as you improve.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-num">01</div>
+            <h3>Choose your goal</h3>
+            <p>Career growth, travel confidence, or study readiness—pick what matters.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">02</div>
+            <h3>Get your path</h3>
+            <p>Personalized lessons with bilingual support and milestones that keep you moving.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">03</div>
+            <h3>Practice live</h3>
+            <p>Work with tutors and peers—then track progress with weekly notes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Designed for how you learn.</h2>
+          <p>Clean structure, human support, and immersive practice—without feeling like a textbook.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card feature-card">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 7h10M7 12h7M7 17h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="2" opacity=".35"/>
+              </svg>
+            </div>
+            <div class="label">Adaptive</div>
+            <h3>Personalized Learning</h3>
+            <p>Adaptive paths aligned to your goals, with milestones and weekly progress notes.</p>
+            <div class="card-stat">92% reach Milestone 1 within 10 days.</div>
+            <a class="learn-more" href="#pricing">Learn more →</a>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 12a4 4 0 1 0-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 20c.7-3.4 3.7-6 8-6s7.3 2.6 8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M18 8h3m-1.5-1.5V9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+              </svg>
+            </div>
+            <div class="label">Human-led</div>
+            <h3>Live Tutors</h3>
+            <p>Native-speaking coaches for 1:1 sessions and small-group conversation labs.</p>
+            <div class="card-stat">4.8★ average across 20k+ sessions.</div>
+            <a class="learn-more" href="#pricing">Learn more →</a>
+          </article>
+
+          <article class="card feature-card">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2a10 10 0 1 0 10 10" stroke="currentColor" stroke-width="2" opacity=".35"/>
+                <path d="M2 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12 2c3 3.6 4.5 7 4.5 10S15 18.4 12 22c-3-3.6-4.5-7-4.5-10S9 5.6 12 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="label">Immersive</div>
+            <h3>Cultural Immersion</h3>
+            <p>Culture labs, accent tuning, and real-world scenarios to help it stick.</p>
+            <div class="card-stat">80% report higher confidence after 3 labs.</div>
+            <a class="learn-more" href="#pricing">Learn more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Progress that shows up in real life.</h2>
+          <p>Stories from professionals and students building opportunities through language.</p>
+        </div>
+
+        <div class="testimonial-grid" id="testimonialGrid">
+          <article class="testimonial active">
+            <div class="t-head">
+              <div class="avatar">P</div>
+              <div>
+                <div class="t-name"><strong>Priya</strong> — Product Manager, Berlin</div>
+                <div class="t-badges">
+                  <span class="badge">Spanish</span>
+                  <span class="badge badge-soft">Client win • 6 weeks</span>
+                </div>
+              </div>
+            </div>
+            <p>“I landed a client in Madrid after six weeks of evening sessions.”</p>
+          </article>
+
+          <article class="testimonial">
+            <div class="t-head">
+              <div class="avatar">L</div>
+              <div>
+                <div class="t-name"><strong>Lucas</strong> — Analyst, Toronto</div>
+                <div class="t-badges">
+                  <span class="badge">French</span>
+                  <span class="badge badge-soft">Meeting-ready • 8 weeks</span>
+                </div>
+              </div>
+            </div>
+            <p>“The cultural labs made speaking in meetings feel natural.”</p>
+          </article>
+
+          <article class="testimonial">
+            <div class="t-head">
+              <div class="avatar">M</div>
+              <div>
+                <div class="t-name"><strong>María</strong> — Student, Mexico City</div>
+                <div class="t-badges">
+                  <span class="badge">English</span>
+                  <span class="badge badge-soft">B2 prep • 4 months</span>
+                </div>
+              </div>
+            </div>
+            <p>“Peer rooms kept me accountable, and tutors refined my accent.”</p>
+          </article>
+
+          <article class="testimonial spotlight">
+            <div class="spotlight-top">
+              <div class="spotlight-title">Spotlight</div>
+              <span class="badge badge-soft">Interview-ready • 6 weeks</span>
+            </div>
+            <h3>From “I freeze” to “I can lead the conversation.”</h3>
+            <p class="spotlight-p">
+              A focused path + weekly tutor sessions. Practiced real interview prompts and received bilingual feedback.
+            </p>
+            <div class="spotlight-metrics">
+              <div><strong>+38%</strong><span>speaking confidence</span></div>
+              <div><strong>12</strong><span>live sessions</span></div>
+              <div><strong>6</strong><span>weeks</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Plans that fit your goals.</h2>
+          <p>Start free, upgrade when you’re ready. Cancel anytime.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="price-card">
+            <div class="price-top">
+              <h3>Starter</h3>
+              <div class="recommend">Recommended for: steady self-paced learners</div>
+              <div class="price">$19 <span>/mo after trial</span></div>
+            </div>
+            <ul class="checklist">
+              <li>Core lessons & weekly goals</li>
+              <li>Community chat</li>
+              <li>Progress tracking</li>
+            </ul>
+            <a class="btn btn-primary w100" href="#">Start free trial</a>
+          </article>
+
+          <article class="price-card popular">
+            <div class="popular-tag">Most popular</div>
+            <div class="price-top">
+              <h3>Pro</h3>
+              <div class="recommend">Recommended for: career + conversation practice</div>
+              <div class="price">$39 <span>/mo</span></div>
+            </div>
+            <ul class="checklist">
+              <li>Everything in Starter</li>
+              <li>2 live tutor sessions / month</li>
+              <li>Culture labs & progress reports</li>
+            </ul>
+            <a class="btn btn-primary w100" href="#">Start free trial</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-top">
+              <h3>Career</h3>
+              <div class="recommend">Recommended for: interview prep + fast progress</div>
+              <div class="price">$69 <span>/mo</span></div>
+            </div>
+            <ul class="checklist">
+              <li>Everything in Pro</li>
+              <li>4 live sessions / month</li>
+              <li>Interview prep pathway</li>
+            </ul>
+            <a class="btn btn-primary w100" href="#">Start free trial</a>
+          </article>
+        </div>
+
+        <div class="compare">
+          <h3 class="compare-title">Plan comparison</h3>
+          <div class="table" role="table" aria-label="Pricing comparison table">
+            <div class="trow thead" role="row">
+              <div class="tcell" role="columnheader">Feature</div>
+              <div class="tcell" role="columnheader">Starter</div>
+              <div class="tcell" role="columnheader">Pro</div>
+              <div class="tcell" role="columnheader">Career</div>
+            </div>
+
+            <div class="trow" role="row">
+              <div class="tcell" role="cell">Personalized learning path</div>
+              <div class="tcell" role="cell">✓</div>
+              <div class="tcell" role="cell">✓</div>
+              <div class="tcell" role="cell">✓</div>
+            </div>
+            <div class="trow" role="row">
+              <div class="tcell" role="cell">Bilingual support</div>
+              <div class="tcell" role="cell">✓</div>
+              <div class="tcell" role="cell">✓</div>
+              <div class="tcell" role="cell">✓</div>
+            </div>
+            <div class="trow" role="row">
+              <div class="tcell" role="cell">Live tutor sessions / month</div>
+              <div class="tcell" role="cell">—</div>
+              <div class="tcell" role="cell">2</div>
+              <div class="tcell" role="cell">4</div>
+            </div>
+            <div class="trow" role="row">
+              <div class="tcell" role="cell">Cultural immersion labs</div>
+              <div class="tcell" role="cell">—</div>
+              <div class="tcell" role="cell">✓</div>
+              <div class="tcell" role="cell">✓</div>
+            </div>
+            <div class="trow" role="row">
+              <div class="tcell" role="cell">Weekly progress reports</div>
+              <div class="tcell" role="cell">—</div>
+              <div class="tcell" role="cell">✓</div>
+              <div class="tcell" role="cell">✓</div>
+            </div>
+            <div class="trow" role="row">
+              <div class="tcell" role="cell">Interview prep pathway</div>
+              <div class="tcell" role="cell">—</div>
+              <div class="tcell" role="cell">—</div>
+              <div class="tcell" role="cell">✓</div>
+            </div>
+          </div>
+          <p class="fine compare-note">No credit card required for the free trial. Cancel anytime.</p>
+        </div>
+
+        <div class="cta-panel">
+          <div>
+            <h3>Start speaking with confidence in weeks, not months.</h3>
+            <p>Secure payments. Cancel anytime. Built for real conversations.</p>
+          </div>
+          <a class="btn btn-primary" href="#">Start your free trial</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-cta" id="mobileCta" role="region" aria-label="Quick actions">
+    <div class="mobile-cta-inner">
+      <div class="mobile-cta-copy">
+        <strong>Start free</strong>
+        <span>No card required</span>
+      </div>
+      <a class="btn btn-primary" href="#pricing">Free trial</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">LR</span>
+          <span class="brand-name">LinguaRise</span>
+        </div>
+        <p class="fine">Learn languages the way you live them.</p>
+        <div class="footer-trust">
+          <span class="trust-pill dark">Secure payment</span>
+          <span class="trust-pill dark">Certified tutors</span>
+          <span class="trust-pill dark">Privacy-first</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#how">How it works</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#">Contact</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms & Privacy</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span class="fine">© <span id="year"></span> LinguaRise. All rights reserved.</span>
+      <span class="fine">LinkedIn • Instagram • YouTube</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
